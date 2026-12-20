@@ -2,7 +2,7 @@
 
 **«Есть место»** - приложение для Android, которое отслеживает свободные места в поездах РЖД и уведомляет, когда появляются билеты по заданным параметрам.
 
-[**Скачать последнюю версию (APK)**](https://github.com/impururin/estmesto/releases/latest)
+[**Скачать последнюю версию APK**](https://github.com/impururin/estmesto/releases/latest)
 
 ## Возможности
 
